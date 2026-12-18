@@ -1,5 +1,6 @@
 # Class Pancake Recipe
 
+Serves: 10
 Serves: 4
 
 ## Ingredients
