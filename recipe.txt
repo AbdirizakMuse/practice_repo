@@ -1,6 +1,7 @@
 # Class Pancake Recipe
 
 Serves: 10
+Serves: 4
 
 ## Ingredients
 - 1 cup flour
@@ -11,3 +12,4 @@ Serves: 10
 
 ## Topping
 Maple syrup
+Blueberries
